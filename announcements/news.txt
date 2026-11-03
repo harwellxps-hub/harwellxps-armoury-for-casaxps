@@ -1,5 +1,19 @@
 HXPS-NEWS-1
 HXPS-ANNOUNCEMENT-2
+id: harwellxps-armoury-updates-20261103-dfc9a8
+expires: 2026-12-31
+title: HarwellXPS Armoury Updates
+image: images/harwellxps-armoury-updates-20261103-dfc9a8.png
+link: https://www.harwellxps.uk/armoury
+button: Find the new version here
+published: 2026-11-03
+item: dfc9a851f8
+
+Armoury has been updated! Lineshape optimiser has been replaced with 'Peak Fitting' - enabling complete control over your XPS modelling. Also includes a personal fitting library so you can easily and quickly save and reuse peak fits!
+
+Sample library has also been updated to improve navigability and UX.
+HXPS-NEWS-ITEM
+HXPS-ANNOUNCEMENT-2
 id: harwellxps-casa-armoury-is-live-20261008-2b0800
 expires: 2026-12-31
 title: HarwellXPS Casa Armoury is LIVE
