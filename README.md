@@ -15,7 +15,7 @@ Free to use. Please read "Using it in your work" below.
 
 ## Install
 
-1. Download the ZIP from the Releases page (or SourceForge). You can check it against the `.sha256` file.
+1. Download the ZIP from [`downloads/`](downloads/) (or SourceForge). You can check it against its `.sha256` file.
 2. Extract the **whole** ZIP to a folder you can write to (for example `Documents\HarwellXPS Armoury`).
    Do not run it from inside the ZIP.
 3. Run `HarwellXPS-Armoury.exe`.
@@ -27,10 +27,10 @@ warning the first time, choose **More info**, then **Run anyway**.
 
 | Tool | What it does |
 |---|---|
-| XPS Import | Opens Thermo Avantage (.VGD) folders and Kratos ESCApe (.experiment) files in CasaXPS; name your samples, define experimental variables, and group spectra into VAMAS files |
-| Lineshape Tester | Tests and optimises Casa lineshape parameters, with shared groups and doublet constraints |
+| XPS Import | Opens Thermo Avantage (.VGD) folders, Kratos ESCApe (.experiment) files, NeXus beamline files and VAMAS in CasaXPS; name your samples, define experimental variables and series (depth profiles, ARXPS, X-ray exposure, summed repeats, ESCApe snapshot maps with each point's x and y), and group spectra into VAMAS files. Imports a HarwellXPS report into the Sample Library |
+| Peak Fitting | Fits in Casa's own document: Casa lineshapes, ties and tolerances (to other regions and to whole combined peaks too), several regions side by side and fitted together, Shirley and Tougaard backgrounds as Casa draws them, and models saved in the Sample Library and shared as files. Send to Casa puts the fit into the block |
 | Spectrum Plotter | Publication figures from Casa fits: overlays, stacks, panels; SVG, PNG and Excel export |
-| Sample Library | A folder of your own for imported spectra, samples, sessions and analyses. On by default; choose its folder in the Library settings |
+| Sample Library | A folder of your own for imported spectra, samples, sessions and analyses, with each sample's nominal and measured compositions. On by default; choose its folder in the Library settings |
 
 More tools (for example Correlation Analysis) are released separately as individual downloads and
 added from the Plugin manager.
