@@ -1,9 +1,13 @@
 HXPS-UPDATES-1
 channel=public
-published=2026-11-12T18:38:15Z
+published=2026-12-04T09:08:16Z
 key=hxps-2026
 plugin=harwellxps.peak-fitting 0.5.1 0.13 1187172 0E8AB46552C8B976D603FDF57687197E1176C93DD90ABCCD4B3B46F7594ED803 plugins/peak-fitting/peak-fitting-0.5.1.zip
+about=harwellxps.peak-fitting Peak Fitting|Fit in Casa's document with ties and tolerances (at the current ratio, to other regions and to whole combined peaks too), several regions side by side and fitted together, combined peaks with area shares, models kept in the Sample Library and shared as files, Casa lineshapes and a Tougaard background; Send to Casa puts the fit into the block, on the calibration Casa reads. References: the Sample Library's reference data for the open line drawn over the spectrum net of background, lined up, fitted as a combination, or taken as the starting model. 0.8: Save to Library keeps f
 plugin=org.harwellxps.correlation 1.7.1 0.13 624911 9AB563D19FC451C6019F3C388CF1663AB6E802FC56283B2757DF83B41522AD72 plugins/correlation/correlation-1.7.1.zip
+about=org.harwellxps.correlation Correlation Analysis|Correlation and phase-model analysis of CasaXPS VAMAS series, from fitted components or region quantification (Bhatt, Isaacs, Liu and Palgrave 2024).
 plugin=org.harwellxps.plotter 0.6.2 0.13 118784 74C0487261238EF6BAC8C7190D29319843B7913B985EDFC0357D138C365DB284 plugins/plotter/plotter-0.6.2.zip
-plugin=org.harwellxps.xps-import 0.6.7 0.13 1814693 AD7FABC2C8749CBDF11A9921E4B48996286D8C5EBBB9AA706A4F0660F78FD9B0 plugins/xps-import/xps-import-0.6.7.zip
-signature=3a2d23a6de2b60c6dcd6486e586d408eced95d4a2d5b1c302f99ec109291d8aaed4cd06d07f0fa36532c19844518a794ca7a5aa72582afd75146f905c5dc771d
+about=org.harwellxps.plotter Spectrum Plotter|Publication figures, overlays and stack plots from Casa VAMAS data.
+plugin=org.harwellxps.xps-import 0.8.1 0.13 2040737 9EBD9F3FE72CE737AF8C8D7CC1D836D88C2B602290FF49EA4B266BC3178538F3 plugins/xps-import/xps-import-0.8.1.zip
+about=org.harwellxps.xps-import XPS Import (Avantage / ESCApe / NeXus)|Avantage folders, Kratos ESCApe experiments, NeXus beamline files (XPS and NEXAFS) and VAMAS into CasaXPS, as sample > location > experiment, with experimental variables, series (depth profiles, ARXPS, X-ray exposure, summed repeats or ESCApe snapshot maps), optical pictures and every metadata value; Raman (OMNIC .SPA, DXR Raman .VGD, CSV; drawn by Casa high to low, its binding energy the Raman shift) and thermal data (TPD, TPR, TPO, TGA, DSC tables, on a regular temperature step) as VAMAS that Casa opens, their raw files kept in the Sample Library; Surface Science Spectra 
+signature=450116db1d63422c014e562ee8c9b177281569d45160356f87e6b2a849d7148705a6bcd7e6408a75f8f6d222ef7fbf9561b13c5c861abe35f4bb68573bb0c27f
