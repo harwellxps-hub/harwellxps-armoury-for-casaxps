@@ -20,6 +20,9 @@ Free to use. Please read "Using it in your work" below.
    Do not run it from inside the ZIP.
 3. Run `HarwellXPS-Armoury.exe`.
 
+**Moving from an earlier version:** close the Armoury and CasaXPS, extract the new ZIP to a **new** folder, run it, and in
+Library settings choose the Library folder you already use.
+
 There is no installer and it does not need administrator rights. If Windows shows a SmartScreen
 warning the first time, choose **More info**, then **Run anyway**.
 
@@ -27,17 +30,18 @@ warning the first time, choose **More info**, then **Run anyway**.
 
 | Tool | What it does |
 |---|---|
-| XPS Import | Opens Thermo Avantage (.VGD) folders, Kratos ESCApe (.experiment) files, NeXus beamline files and VAMAS in CasaXPS; name your samples, define experimental variables and series (depth profiles, ARXPS, X-ray exposure, summed repeats, ESCApe snapshot maps with each point's x and y), and group spectra into VAMAS files. Imports a HarwellXPS report into the Sample Library |
-| Peak Fitting | Fits in Casa's own document: Casa lineshapes, ties and tolerances (to other regions and to whole combined peaks too), several regions side by side and fitted together, Shirley and Tougaard backgrounds as Casa draws them, and models saved in the Sample Library and shared as files. Send to Casa puts the fit into the block |
+| XPS Import | Opens Thermo Avantage (.VGD) folders, Kratos ESCApe (.experiment) files, NeXus beamline files, Surface Science Spectra records and VAMAS in CasaXPS, and brings in Raman and thermal (TPD, TPR, TGA, DSC, including METTLER STARe) data. Name your samples, define experimental variables and series (depth profiles, ARXPS, X-ray exposure, summed repeats, ESCApe snapshot maps with each point's x and y), and group spectra into VAMAS files. Imports a HarwellXPS report into the Sample Library |
+| Peak Fitting | Fits in Casa's own document: Casa lineshapes, ties and tolerances (to other regions and to whole combined peaks too), several regions side by side and fitted together, Shirley and Tougaard backgrounds as Casa draws them. Compare with reference spectra from your Sample Library, keep fits there to reopen, and share models as files. Send to Casa puts the fit into the block |
 | Spectrum Plotter | Publication figures from Casa fits: overlays, stacks, panels; SVG, PNG and Excel export |
-| Sample Library | A folder of your own for imported spectra, samples, sessions and analyses, with each sample's nominal and measured compositions. On by default; choose its folder in the Library settings |
+| Correlation Analysis | Correlation and phase-model analysis of a series of spectra, from fitted components or region quantification (Bhatt, Isaacs, Liu and Palgrave, 2024), with a worked example |
+| HarwellXPS Training Zone | Eight getting-started lessons, from opening a data file to a metal-and-oxide analysis: animated explanations, guided practice in a simulated CasaXPS, and a check of the work you save from CasaXPS |
+| Sample Library | A folder of your own for imported spectra, samples, sessions and analyses, with each sample's compositions, physical, chemical and hazard details, and each measurement's metadata and report. On by default; choose its folder in the Library settings |
 
-More tools (for example Correlation Analysis) are released separately as individual downloads and
-added from the Plugin manager.
+More tools are released separately and added from the Plugin manager.
 
 ## The Sample Library
 
-- It is a folder you choose, on your own computer. Nothing in it is sent anywhere.
+- It is a folder you choose, on your own computer. Nothing in it is sent anywhere (looking up a CAS number sends that number to PubChem, when you press the button).
 - Raw data is never changed. Files are copied in, checked with SHA-256 before and after copying, and
   stored read-only. **Check library** re-verifies every file at any time.
 - Nothing is deleted: records are archived, and anything damaged is reported, never silently replaced.
@@ -55,6 +59,8 @@ Once per launch the Armoury fetches two small signed text files from this reposi
 announcement feed (occasional HarwellXPS news such as training courses; **News** in the Armoury lists
 earlier ones) and the list of current plugin versions. Nothing about you or your computer is sent.
 Both can be turned off in `armour.ini`.
+
+In the Sample Library, **Look up** sends the CAS number you typed, and nothing else, to PubChem.
 
 ## Using it in your work
 
