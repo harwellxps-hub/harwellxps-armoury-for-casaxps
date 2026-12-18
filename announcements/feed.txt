@@ -1,11 +1,19 @@
 HXPS-ANNOUNCEMENT-2
-id: harwellxps-armoury-updates-20261103-dfc9a8
-expires: 2026-12-31
-title: HarwellXPS Armoury Updates
-image: images/harwellxps-armoury-updates-20261103-dfc9a8.png
+id: harwellxps-armoury-0-14-is-here-20261218-bf0069
+expires: 2027-02-28
+title: HarwellXPS Armoury 0.14 is here
 link: https://www.harwellxps.uk/armoury
-button: Find the new version here
+button: Get the new version
 
-Armoury has been updated! Lineshape optimiser has been replaced with 'Peak Fitting' - enabling complete control over your XPS modelling. Also includes a personal fitting library so you can easily and quickly save and reuse peak fits!
+A new Armoury is out, and this time you can choose an installer (no administrator rights needed) or the standalone ZIP as before.
 
-Sample library has also been updated to improve navigability and UX.
+New in 0.14:
+- HarwellXPS Training Zone: eight guided lessons, from opening your first file to a full metal-and-oxide analysis, with practice in a simulated CasaXPS and a check of the work you save from CasaXPS itself.
+- Correlation Analysis now comes built in, with its worked example.
+- Peak Fitting 0.8: save your fits to the Sample Library and reopen them later, and compare your spectra with reference spectra.
+- The Sample Library keeps full metadata for every sample and measurement, with a CAS number lookup on PubChem.
+- XPS Import 0.9 reads METTLER STARe, Raman and thermal data, and Surface Science Spectra records.
+
+Plugins update themselves from the Plugin manager, but the Armoury itself does not, and Peak Fitting 0.8 needs the new version: download it with the button below. Your Sample Library carries straight over.
+
+Thank you to our supporters, now in the Training Zone, and to the HarwellXPS team for testing.
