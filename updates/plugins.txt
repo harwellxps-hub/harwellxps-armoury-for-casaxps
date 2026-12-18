@@ -1,6 +1,6 @@
 HXPS-UPDATES-1
 channel=public
-published=2026-12-16T21:24:07Z
+published=2026-12-18T16:35:15Z
 key=hxps-2026
 plugin=harwellxps.peak-fitting 0.8.0 0.14 1285230 3A01C0E7189017C3A947D5AB5FD7945D7F0C77F229C8C72F8D8FD8C6A3273AEC plugins/peak-fitting/peak-fitting-0.8.0.zip
 about=harwellxps.peak-fitting Peak Fitting|Fit in Casa's document with ties and tolerances (at the current ratio, to other regions and to whole combined peaks too), several regions side by side and fitted together, combined peaks with area shares, models kept in the Sample Library and shared as files, Casa lineshapes and a Tougaard background; Send to Casa puts the fit into the block, on the calibration Casa reads. References: the Sample Library's reference data for the open line drawn over the spectrum net of background, lined up, fitted as a combination, or taken as the starting model. 0.8: Save to Library keeps f
@@ -8,8 +8,8 @@ plugin=org.harwellxps.correlation 1.7.4 0.13 629342 11E5532EC93679F720352029F125
 about=org.harwellxps.correlation Correlation Analysis|Correlation and phase-model analysis of CasaXPS VAMAS series, from fitted components or region quantification (Bhatt, Isaacs, Liu and Palgrave 2024).
 plugin=org.harwellxps.plotter 0.6.4 0.13 122534 D53F1D0179B96D9A9101570AA21B77E5E242ED65B785EBB8FDAA3A99068B91A4 plugins/plotter/plotter-0.6.4.zip
 about=org.harwellxps.plotter Spectrum Plotter|Publication figures, overlays and stack plots from Casa VAMAS data.
-plugin=org.harwellxps.training-zone 0.3.0 0.14 442616 1468919DD7EFA8F146C39821E39450F0BBE9FF5208B13DDF246454271C36A298 plugins/training-zone/training-zone-0.3.0.zip
+plugin=org.harwellxps.training-zone 0.3.1 0.14 448995 81D970F851432BF23D81C712FEB1A07909BADD4CE69BFAE860965AE8B8574E32 plugins/training-zone/training-zone-0.3.1.zip
 about=org.harwellxps.training-zone HarwellXPS Training Zone|Getting started with data analysis: eight lessons from opening a data file to a metal-and-oxide analysis, each with animated explanations, guided practice in Mini-Casa and a check of the work you save from CasaXPS.
 plugin=org.harwellxps.xps-import 0.9.0 0.13 2153455 DCB821B8F9D8C9E72BE8E1C28EECB4D6BCA158B036D7ADF2E11917CBB41CC6A5 plugins/xps-import/xps-import-0.9.0.zip
 about=org.harwellxps.xps-import XPS Import (Avantage / ESCApe / NeXus)|Avantage folders, Kratos ESCApe experiments, NeXus beamline files (XPS and NEXAFS) and VAMAS into CasaXPS, as sample > location > experiment, with experimental variables, series (depth profiles, ARXPS, X-ray exposure, summed repeats or ESCApe snapshot maps), optical pictures and every metadata value; Raman (OMNIC .SPA, DXR Raman .VGD, CSV; drawn by Casa high to low, its binding energy the Raman shift) and thermal data (TPD, TPR, TPO, TGA, DSC tables, on a regular temperature step; METTLER STARe exports as their own run's TGA and DSC blocks with the instrument record, also o
-signature=ecfeaa15baafeb336afc64dadbd9ad4bc82cd78c1d0542a10578e5f3656e62629d68ea418d5256b3743a1d4653c32d6a65baefc0115231ed9cff1609ee1cd8e2
+signature=80e9755f75847e16c188281fdffc83fdacd57539871cc3c41825adf66ad2821a8efbd1dacffba4b9910b0118aeb93985106f74a2fb000f9b51707f3ccbb43643
