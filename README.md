@@ -15,16 +15,21 @@ Free to use. Please read "Using it in your work" below.
 
 ## Install
 
-1. Download the ZIP from [`downloads/`](downloads/) (or SourceForge). You can check it against its `.sha256` file.
-2. Extract the **whole** ZIP to a folder you can write to (for example `Documents\HarwellXPS Armoury`).
-   Do not run it from inside the ZIP.
-3. Run `HarwellXPS-Armoury.exe`.
+Two downloads hold the same program and tools; choose one. Both are in [`downloads/`](downloads/) (or on SourceForge),
+each with a `.sha256` file to check it against.
 
-**Moving from an earlier version:** close the Armoury and CasaXPS, extract the new ZIP to a **new** folder, run it, and in
-Library settings choose the Library folder you already use.
+- **Installer** (`...-setup.exe`): installs for you only, with no administrator rights, into
+  `AppData\Local\Programs\HarwellXPS Armoury`, with a Start-menu entry, an optional desktop shortcut and an uninstaller
+  (Settings > Apps). Installing a newer version keeps your settings and any plugins you added.
+- **Standalone** (`.zip`): nothing is installed. Extract the **whole** ZIP to a folder you can write to (for example
+  `Documents\HarwellXPS Armoury`, or a USB stick) and run `HarwellXPS-Armoury.exe`. Do not run it from inside the ZIP.
+  To remove it, delete the folder.
 
-There is no installer and it does not need administrator rights. If Windows shows a SmartScreen
-warning the first time, choose **More info**, then **Run anyway**.
+**Moving from an earlier version:** close the Armoury and CasaXPS. Run the installer, or extract the new ZIP to a **new**
+folder. Start it, and in Library settings choose the Library folder you already use.
+
+Neither needs administrator rights. If Windows shows a SmartScreen warning the first time, choose **More info**, then
+**Run anyway**. Your Sample Library is a folder you choose: uninstalling or deleting the Armoury never touches it.
 
 ## What is included
 
